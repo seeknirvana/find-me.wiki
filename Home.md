@@ -26,3 +26,13 @@
 
   run grails -version on your mac terminal, you should see this - Grails version: 2.4.4
 
+* Install Mongo version 3.0.4
+  Follow the document in the link below:
+  http://docs.mongodb.org/master/tutorial/install-mongodb-on-os-x/
+
+* Install STS for eclipse with spring support
+  https://spring.io/tools/sts/all
+
+* Get the latest and Run project
+
+  Navigate to project root folder - **grails run-app**
