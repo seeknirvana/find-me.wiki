@@ -6,22 +6,23 @@
 
 * Install gvm or sdkman 
 
-run - $ curl -s http://get.sdkman.io | bash --> on mac terminal
+  run - $ curl -s http://get.sdkman.io | bash --> on mac terminal
 
-refer to installation page for further information - http://sdkman.io/install.html
+  refer to installation page for further information - http://sdkman.io/install.html
 
 * Install Java 1.7
-run java -version on your mac terminal, you should see this -
-java version "1.7.0_79"
-Java(TM) SE Runtime Environment (build 1.7.0_79-b15)
-Java HotSpot(TM) 64-Bit Server VM (build 24.79-b02, mixed mode)
+  java version "1.7.0_79"
+  Java(TM) SE Runtime Environment (build 1.7.0_79-b15)
+  Java HotSpot(TM) 64-Bit Server VM (build 24.79-b02, mixed mode)
 
 * Install groovy version 2.4.3
-run sdkman install groovy 2.4.3
+  run sdkman install groovy 2.4.3
 
-run groovy -version on your mac terminal, you should see this - Groovy Version: 2.4.3 JVM: 1.7.0_79 Vendor: Oracle Corporation OS: Mac OS X
+  run groovy -version on your mac terminal, you should see this - Groovy Version: 2.4.3 JVM: 1.7.0_79 Vendor:
+  Oracle Corporation OS: Mac OS X
 
 * Install grails version 2.4.4
-run sdkman install grails 2.4.4
+  run sdkman install grails 2.4.4
 
-run grails -version on your mac terminal, you should see this - Grails version: 2.4.4
+  run grails -version on your mac terminal, you should see this - Grails version: 2.4.4
+
